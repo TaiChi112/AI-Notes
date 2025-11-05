@@ -83,6 +83,11 @@ flowchart LR
     E --> F[MLOps Basics<br/>CI/CD, Docker, Deployment]
     F --> G[Scalability & Cloud ML<br/>AWS SageMaker, GCP Vertex AI]
 ```
+**🧠 Machine Learning Engineer**
+- ทำอะไรได้บ้าง: สร้างและปรับปรุงโมเดล ML สำหรับ production
+- แก้ปัญหา: ทำให้ระบบเรียนรู้จากข้อมูลและทำนายได้อย่างมีประสิทธิภาพ
+- ควรรู้: Python, scikit-learn, Feature Engineering, Deployment
+
 **🔍 คำอธิบาย:**
 - สายนี้เน้นการ “สร้างและปรับปรุงโมเดลที่นำไปใช้งานจริง”
 - ต้องเข้าใจการเลือกโมเดล, ปรับ parameter, ทำ data pipeline, และ deploy ได้จริง
@@ -98,6 +103,11 @@ flowchart LR
     E --> F[Business Intelligence & Communication<br/>Storytelling, Dashboards, Reporting]
     F --> G[Advanced Topics<br/>Causal Inference, Time Series Forecasting]
 ```
+**📊 Data Scientist**
+- ทำอะไรได้บ้าง: วิเคราะห์ข้อมูล, หา pattern, สร้าง insight เชิงธุรกิจ
+- แก้ปัญหา: ตอบคำถาม “ทำไม” และ “จะเกิดอะไรถ้า...” ด้วยข้อมูล
+- ควรรู้: Pandas, Statistics, Visualization, Storytelling
+
 **🔍 คำอธิบาย:**
 - สายนี้เน้น “เข้าใจข้อมูลเชิงลึก + สร้าง insight ทางธุรกิจ”
 - ต้องอธิบายผลลัพธ์เชิงสถิติให้ทีมเข้าใจได้ง่าย
@@ -113,6 +123,10 @@ flowchart LR
     E --> F[Applied NLP Projects<br/>Chatbot, Translation, Sentiment Analysis]
     F --> G[Responsible NLP<br/>Bias Detection, Explainability]
 ```
+**💬 NLP Engineer**
+- ทำอะไรได้บ้าง: พัฒนาโมเดลเข้าใจภาษา เช่น Chatbot, Translation, LLMs
+- แก้ปัญหา: ช่วยให้เครื่องเข้าใจและตอบข้อความได้เหมือนมนุษย์
+- ควรรู้: Tokenization, Transformer, HuggingFace, Prompt Engineering
 
 **🔍 คำอธิบาย:**
 - เน้นการทำให้ “คอมพิวเตอร์เข้าใจภาษา”
@@ -129,6 +143,10 @@ flowchart LR
     E --> F[Advanced Topics<br/>GANs, Diffusion Models, Vision Transformers]
     F --> G[Applied Projects<br/>Face Recognition, Medical Imaging, Scene Understanding]
 ```
+**🖼️ Computer Vision Engineer**
+- ทำอะไรได้บ้าง: พัฒนาโมเดลมองเห็น เช่น ตรวจจับวัตถุ ใบหน้า หรือภาพทางการแพทย์
+- แก้ปัญหา: ทำให้ระบบเข้าใจโลกภาพและวิดีโอ
+- ควรรู้: CNN, OpenCV, YOLO, Image Augmentation
 
 **🔍 คำอธิบาย:**
 - เน้นการ “สอนให้ AI มองเห็นและเข้าใจภาพ”
@@ -145,10 +163,10 @@ flowchart LR
     E --> F[Scaling ML Systems<br/>Kubernetes, Airflow, Data Pipeline]
     F --> G[Cloud MLOps<br/>AWS, GCP, Azure Machine Learning]
 ```
-**🔍 คำอธิบาย:**
-- เน้น “ทำให้โมเดล AI ใช้งานได้จริงในระบบขนาดใหญ่”
-- ต้องรู้ทั้ง ML และ DevOps
-- ทักษะสำคัญ: Docker, CI/CD, Kubernetes, Monitoring, Cloud Platform
+**⚙️ MLOps Engineer**
+- ทำอะไรได้บ้าง: ดูแล pipeline ตั้งแต่ training → deploy → monitor
+- แก้ปัญหา: ทำให้ AI ใช้งานจริงในองค์กรได้อย่างเสถียร
+- ควรรู้: Docker, Kubernetes, MLflow, CI/CD, Cloud
 
 **🧩 6. Deep Learning Researcher Path**
 ```mermaid
@@ -159,6 +177,10 @@ flowchart LR
     D --> E[Research Implementation<br/>Reproducing Papers, Benchmarking]
     E --> F[Scientific Communication<br/>Paper Writing, Experiment Logging, Open Source]
 ```
+**🧬 Deep Learning Researcher**
+- ทำอะไรได้บ้าง: วิจัยและพัฒนาโมเดลใหม่ (เช่น Transformer, Diffusion)
+- แก้ปัญหา: สร้างวิธีใหม่ให้ AI ฉลาดขึ้นหรือประหยัดทรัพยากร
+- ควรรู้: PyTorch, TensorFlow, Paper reading, Math เชิงลึก
 
 **🔍 คำอธิบาย:**
 - เน้น “สร้างหรือปรับปรุงเทคนิคใหม่ใน AI”
